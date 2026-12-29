@@ -2,7 +2,6 @@
   "game": "Rob Run",
   "active": true,
   "dumped_at": "2026-12-29T19:29:17.977Z",
-  "dumped_with": "RRDumper offsets.hpp extractor",
   "count": 331,
   "offsets": {
     "bc_dead": 240,
